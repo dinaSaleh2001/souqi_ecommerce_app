@@ -22,7 +22,7 @@ Souqi is a fully functional and responsive e-commerce mobile application built e
   - Share via social media using `share_plus` package
 
 ### 🔍 Search Page
-- Search by the first letter of a product.
+- Search by the first letters of a product name.
 - Results are displayed as cards.
 - Clicking a result leads to the detailed page.
 
@@ -64,9 +64,6 @@ Souqi is a fully functional and responsive e-commerce mobile application built e
 ![profile](https://github.com/user-attachments/assets/192c3f29-9df9-48e6-a995-13c6da19843d)
 
 
-## 📽️ Demo
-(Add link to video demo here if available)
-
 ## 🛠️ Tech Stack
 - Flutter
 - Dart
@@ -77,7 +74,7 @@ Souqi is a fully functional and responsive e-commerce mobile application built e
 Built with 💙 by Dina Saleh
 
 ## 📬 Contact
-For feedback or collaboration opportunities, feel free to reach out on [LinkedIn](https://www.linkedin.com/in/dina-saleh-a815b8249) or [Email](dinasaleh729@gmail.com).
+For feedback or collaboration opportunities, feel free to reach out on [LinkedIn](https://www.linkedin.com/in/dina-saleh-a815b8249) or [Email](mailto:dinasaleh729@gmail.com).
 
 ---
 
@@ -88,3 +85,4 @@ git clone https://github.com/dinaSaleh2001/souqi_ecommerce_app.git
 cd souqi_ecommerce_app
 flutter pub get
 flutter run
+```
